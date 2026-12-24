@@ -1,6 +1,7 @@
 # InfraForge — My DevOps Learning & Engineering Journey
 
 This repository documents my step-by-step path from system fundamentals to production-grade DevOps infrastructure.
+**Goal:** Master Linux, Networking, Git, Docker, CI/CD (Jenkins), Terraform, Ansible, Kubernetes & Observability from zero.
 
 ## Progress Log
 
