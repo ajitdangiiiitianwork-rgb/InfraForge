@@ -1,0 +1,18 @@
+# InfraForge — My DevOps Learning & Engineering Journey
+
+This repository documents my step-by-step path from system fundamentals to production-grade DevOps infrastructure.
+
+## Progress Log
+
+### Phase 1: Computer Science & System Fundamentals (Completed)
+- **Program vs Process:** Programs rest passively on SSD; running instances live in RAM with isolated virtual memory maps and PIDs managed by the OS Kernel.
+- **User Space vs Kernel Space:** Apps run in restricted User Space and rely on System Calls (`syscall`) to access hardware safely.
+- **Memory & Permissions:** Virtual memory, Swap vs OOM Killer (`137`), parent-child Environment Variable inheritance, and Linux `rwx` (`chmod 600` / `750`) permissions.
+- **Sockets & Networking:** IP + Port = Socket, `127.0.0.1` (local-only) vs `0.0.0.0` (all interfaces), ephemeral client return ports, DNS, TCP vs UDP, HTTPS (TLS), SSH, and Firewalls (`Connection refused` vs `Timeout`).
+
+### Phase 2: Linux, Command Line & Bash Scripting (Completed)
+- **Terminal vs Shell:** The terminal is only the window; `bash` (or PowerShell) is the shell translating commands into Kernel syscalls.
+- **Filesystem & Logs:** Navigated Linux's single-root `/` tree and inspected/filtered logs using `head`, `tail -f`, `grep -in`, `>` vs `>>`, `|`, and `2>&1`.
+- **Users & Permissions:** Decoded `ls -l` strings (`drwxr-x---`), used `chmod` (`r=4, w=2, x=1`) vs `chown` (ownership), and saw why `/mnt/c/` vs Linux `ext4` (`~`) differ in WSL.
+- **Processes, Packages & Disk:** Learned `ps aux`, `SIGTERM (15)` vs `SIGKILL (9)`, `systemd` (`PID 1`), `apt update` vs `upgrade`, `df -h` vs `du -sh`, `ss -tulpn`, and Cron schedules.
+- **Implemented:** Built [scripts/health_check.sh](scripts/health_check.sh) with `set -eu`, command substitution `$(...)`, threshold checks, and proper `0`/`1` exit codes.
