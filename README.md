@@ -17,3 +17,9 @@ This repository documents my step-by-step path from system fundamentals to produ
 - **Users & Permissions:** Decoded `ls -l` strings (`drwxr-x---`), used `chmod` (`r=4, w=2, x=1`) vs `chown` (ownership), and saw why `/mnt/c/` vs Linux `ext4` (`~`) differ in WSL.
 - **Processes, Packages & Disk:** Learned `ps aux`, `SIGTERM (15)` vs `SIGKILL (9)`, `systemd` (`PID 1`), `apt update` vs `upgrade`, `df -h` vs `du -sh`, `ss -tulpn`, and Cron schedules.
 - **Implemented:** Built [scripts/health_check.sh](scripts/health_check.sh) with `set -eu`, command substitution `$(...)`, threshold checks, and proper `0`/`1` exit codes.
+
+### Phase 3: Git & Version Control Internals (Completed)
+- **Git's 3 Areas & Object Database:** Saw how `git add` writes SHA-1 **Blobs** (content-only, deduplicated), while `git commit` builds **Trees** (folder/filename + permissions) and **Commits** (root tree + parent hash).
+- **Branches & `HEAD`:** Understood branches as lightweight 41-byte commit pointers and `HEAD` as the active position pointer.
+- **Industry PR Workflow:** Practiced feature branching, Merge vs Rebase (Golden Rule: never rebase shared branches), resolving conflicts, `git fetch --prune`, and GitHub Pull Requests.
+
