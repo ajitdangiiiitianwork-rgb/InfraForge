@@ -15,5 +15,7 @@ if [ "$DISK_USAGE" -ge "$DISK_THRESHOLD" ]; then
   exit 1
 else 
   echo "Ok: Server disk is healthy"
+  echo "--- Memory Status ---"
+  free -h
   exit 0
 fi
