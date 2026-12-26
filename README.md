@@ -23,3 +23,7 @@ This repository documents my step-by-step path from system fundamentals to produ
 - **Branches & `HEAD`:** Understood branches as lightweight 41-byte commit pointers and `HEAD` as the active position pointer.
 - **Industry PR Workflow:** Practiced feature branching, Merge vs Rebase (Golden Rule: never rebase shared branches), resolving conflicts, `git fetch --prune`, and GitHub Pull Requests.
 
+### Phase 4: Networking for DevOps (Completed)
+- **Layers & CIDR:** Mapped OSI Layers 2/3/4/7 (`MAC`, `IP`, `TCP/UDP`, `HTTP`) and CIDR sizing (`2^(32 - prefix)` for `/32`, `/28`, `/24`, `/16`, `/0`).
+- **Routing, NAT & Proxies:** Understood Route Tables, DHCP, VLANs, outbound-only Private Subnet security via NAT, Forward vs Reverse Proxy (`Nginx`), and Load Balancer `/health` checks + TLS Termination.
+- **DNS, TLS & Debugging:** Traced the DNS resolution chain (`A`, `CNAME`, `TXT`), Asymmetric -> Symmetric TLS handshake + CA trust store, and practiced debugging with `dig`, `ss`, `curl -Iv`, and self-signed OpenSSL certificates.
