@@ -27,3 +27,9 @@ This repository documents my step-by-step path from system fundamentals to produ
 - **Layers & CIDR:** Mapped OSI Layers 2/3/4/7 (`MAC`, `IP`, `TCP/UDP`, `HTTP`) and CIDR sizing (`2^(32 - prefix)` for `/32`, `/28`, `/24`, `/16`, `/0`).
 - **Routing, NAT & Proxies:** Understood Route Tables, DHCP, VLANs, outbound-only Private Subnet security via NAT, Forward vs Reverse Proxy (`Nginx`), and Load Balancer `/health` checks + TLS Termination.
 - **DNS, TLS & Debugging:** Traced the DNS resolution chain (`A`, `CNAME`, `TXT`), Asymmetric -> Symmetric TLS handshake + CA trust store, and practiced debugging with `dig`, `ss`, `curl -Iv`, and self-signed OpenSSL certificates.
+
+### Phase 5: Docker & Containerization (Completed)
+- **Container Internals:** Distinguished VMs (separate Guest OS + Kernel) from Containers (shared Host Linux Kernel isolated via **Namespaces** and limited via **cgroups**).
+- **Engine, Images & Storage:** Learned Docker CLI vs `dockerd`, port mapping (`-p host:container`), `docker exec -it`, Named Volumes (`--appendonly yes` persistence across `docker compose down`) vs Bind Mounts.
+- **Image Optimization & Security:** Applied layer caching (`requirements.txt` before `COPY . .`), `.dockerignore` build context filtering, Multi-Stage builds, and non-root `USER appuser`.
+- **Implemented:** Built [api/](api/) FastAPI + Redis service with [api/Dockerfile](api/Dockerfile) and [compose.yml](compose.yml) using custom bridge DNS (`redis:6379`) and healthchecks (`503` on Redis failure).
