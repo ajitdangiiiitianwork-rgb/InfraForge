@@ -32,4 +32,4 @@ This repository documents my step-by-step path from system fundamentals to produ
 - **Container Internals:** Distinguished VMs (separate Guest OS + Kernel) from Containers (shared Host Linux Kernel isolated via **Namespaces** and limited via **cgroups**).
 - **Engine, Images & Storage:** Learned Docker CLI vs `dockerd`, port mapping (`-p host:container`), `docker exec -it`, Named Volumes (`--appendonly yes` persistence across `docker compose down`) vs Bind Mounts.
 - **Image Optimization & Security:** Applied layer caching (`requirements.txt` before `COPY . .`), `.dockerignore` build context filtering, Multi-Stage builds, and non-root `USER appuser`.
-- **Implemented:** Built [api/](api/) FastAPI + Redis service with [api/Dockerfile](api/Dockerfile) and [compose.yml](compose.yml) using custom bridge DNS (`redis:6379`) and healthchecks (`503` on Redis failure).
+- **Implemented:** Built [api/](api/) FastAPI + Redis service with [api/Dockerfile](api/Dockerfile) and [compose.yml](compose.yml) using custom bridge DNS (`redis:6379`) and healthchecks (`503` on Redis failure)
